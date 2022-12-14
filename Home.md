@@ -8,6 +8,7 @@ Koen:
 Joralf:
 - [ ] Move and slide -> rest velocity bug?
 - [ ] Folderstructuur -> hoe deel je een project in
+  - [ ] Levels in de world opbouw
 - [ ] Painting van een sprite
 - [ ] Reset level naar start state if dood
 - [ ] Ideeen voor enemies en/of uitdagingen
