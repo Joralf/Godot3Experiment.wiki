@@ -1,5 +1,3 @@
-Todo:
-
 Koen:
 - [ ] Gameplay verbeteren
   - [ ] Level toevoegen
@@ -8,7 +6,14 @@ Koen:
 - [ ] Animated sprite voor player
 
 Joralf:
+- [ ] Move and slide -> rest velocity bug?
 - [ ] Folderstructuur -> hoe deel je een project in
 - [ ] Painting van een sprite
 - [ ] Reset level naar start state if dood
 - [ ] Ideeen voor enemies en/of uitdagingen
+
+Inspiratielijst
+
+* VVVVVV
+* Super Meat Boy Forever
+* And Yet It Moves
