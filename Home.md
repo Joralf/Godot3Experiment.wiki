@@ -2,6 +2,7 @@ Constraints:
 - Level altijd binnen bepaalde min/max boundaries (verticale hoogte = schermhoogte)
 - Altijd rechthoeken
 - Basegame waar je steeds meer modifiers krijgt naarmate je progressed
+- Level = procedurally generated op basis van modules
 
 Todo:
 
