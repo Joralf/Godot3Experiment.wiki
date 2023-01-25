@@ -1,3 +1,9 @@
+Constraints:
+- Level altijd binnen bepaalde min/max boundaries (verticale hoogte = schermhoogte)
+- Altijd rechthoeken
+
+Todo:
+
 Koen:
 - [ ] Gameplay verbeteren
   - [ ] Level toevoegen
